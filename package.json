@@ -1,0 +1,36 @@
+{
+  "name": "tutoring-platform",
+  "version": "1.0.0",
+  "description": "家教平台 - 连接优秀家教与学生的桥梁",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview",
+    "serve": "vite preview --port 3000"
+  },
+  "keywords": [
+    "tutoring",
+    "education",
+    "platform",
+    "vue3",
+    "typescript"
+  ],
+  "author": "家教平台开发团队",
+  "license": "MIT",
+  "dependencies": {
+    "vue": "^3.3.4",
+    "vue-router": "^4.2.5",
+    "pinia": "^2.1.7",
+    "element-plus": "^2.4.1",
+    "@element-plus/icons-vue": "^2.1.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "@vitejs/plugin-vue": "^4.4.0",
+    "typescript": "^5.2.2",
+    "vite": "^4.5.0",
+    "vue-tsc": "^1.8.19"
+  }
+}
